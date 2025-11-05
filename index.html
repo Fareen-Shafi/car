@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Car Speedometer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="speedometer">
+    <div class="dial">
+      <div class="needle" id="needle"></div>
+      <div class="center"></div>
+    </div>
+    <div class="speed-display" id="speedDisplay">0 km/h</div>
+  </div>
+
+  <div class="controls">
+    <button onclick="accelerate()">Accelerate</button>
+    <button onclick="brake()">Brake</button>
+    <button onclick="resetSpeed()">Reset</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

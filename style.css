@@ -1,0 +1,69 @@
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #111;
+  color: white;
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+.speedometer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.dial {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  border: 10px solid #444;
+  border-radius: 50%;
+  background: radial-gradient(circle, #222, #000);
+}
+
+.needle {
+  position: absolute;
+  width: 4px;
+  height: 140px;
+  background: red;
+  top: 10px;
+  left: 50%;
+  transform-origin: bottom center;
+  transform: rotate(-90deg); /* start at 0 */
+  transition: transform 0.2s ease-out;
+}
+
+.center {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: #fff;
+  border-radius: 50%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.speed-display {
+  font-size: 2rem;
+  margin-top: 15px;
+}
+
+.controls button {
+  margin: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #444;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.controls button:hover {
+  background: #666;
+}
